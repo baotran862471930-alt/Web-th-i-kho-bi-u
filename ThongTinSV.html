@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thông tin sinh viên</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="hienThiThongTinSV()">
+    <div class="container">
+      <h2>THÔNG TIN SINH VIÊN</h2>
+      <nav>
+        <a href="ThongTinSV.html">Thông tin SV</a> |
+        <a href="DangKyMon.html">Đăng ký môn</a> |
+        <a href="ThoiKhoaBieu.html">Thời khóa biểu</a>
+      </nav>
+
+      <div class="box">
+        <label>Họ tên:</label>
+        <input type="text" id="hoTen" /><br />
+        <label>Mã sinh viên:</label>
+        <input type="text" id="maSV" /><br />
+        <label>Lớp:</label>
+        <input type="text" id="lop" /><br />
+        <label>Ngành:</label>
+        <input type="text" id="nganh" /><br />
+        <label>Địa chỉ:</label>
+        <input type="text" id="diaChi" /><br />
+        <button onclick="luuThongTin()">💾 Lưu thông tin</button>
+      </div>
+
+      <div id="thongTinSV"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đăng ký môn học</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="hienThiThongTinSV(); hienThiDanhSachMon();">
+    <div class="container">
+      <h2>ĐĂNG KÝ MÔN HỌC</h2>
+      <nav>
+        <a href="ThongTinSV.html">Thông tin SV</a> |
+        <a href="DangKyMon.html">Đăng ký môn</a> |
+        <a href="ThoiKhoaBieu.html">Thời khóa biểu</a>
+      </nav>
+
+      <div id="thongTinSV"></div>
+
+      <div class="box">
+        <table id="bangMon">
+          <thead>
+            <tr>
+              <th>Chọn</th>
+              <th>Mã môn</th>
+              <th>Tên môn học</th>
+              <th>Số tín chỉ</th>
+              <th>Giảng viên</th>
+              <th>Thời gian</th>
+              <th>Phòng học</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>CS101</td>
+              <td>Cơ sở dữ liệu</td>
+              <td>3</td>
+              <td>Nguyễn Văn A</td>
+              <td>Thứ 2 - Tiết 1-3</td>
+              <td>P201</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>XH001</td>
+              <td>Chủ nghĩa khoa học xã hội</td>
+              <td>2</td>
+              <td>Trần Thị B</td>
+              <td>Thứ 3 - Tiết 4-6</td>
+              <td>P105</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>LT001</td>
+              <td>Nhập môn lập trình</td>
+              <td>3</td>
+              <td>Lê Văn C</td>
+              <td>Thứ 4 - Tiết 7-9</td>
+              <td>P305</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>TA001</td>
+              <td>Tiếng Anh tổng quát</td>
+              <td>3</td>
+              <td>Phạm Thị D</td>
+              <td>Thứ 5 - Tiết 1-3</td>
+              <td>P402</td>
+            </tr>
+          </tbody>
+          <tbody id="dsMonHoc">
+            <!-- Sẽ được tạo động bằng JS -->
+          </tbody>
+        </table>
+        <div style="text-align: center; margin-top: 10px">
+          <button onclick="xacNhan()">✅ Xác nhận đăng ký</button>
+          <button onclick="themMon()">➕ Thêm môn</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
